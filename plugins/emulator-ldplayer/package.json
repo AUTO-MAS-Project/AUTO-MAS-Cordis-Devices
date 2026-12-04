@@ -1,0 +1,50 @@
+{
+  "name": "@auto-mas/auto-mas-plugin-emulator-ldplayer",
+  "version": "0.1.2",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "mas-development": "./src/index.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "keywords": [
+    "auto-mas-plugin"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "AUTO-MAS emulator-ldplayer Cordis component",
+  "mas": {
+    "hidden": false,
+    "category": "game-management",
+    "description": {
+      "zh": "通过雷电模拟器管理程序发现和控制多开实例",
+      "en": "Discover and control LDPlayer instances through its management utility"
+    }
+  },
+  "autoMas": {
+    "id": "emulator-ldplayer",
+    "abi": 1,
+    "hostDependencies": {
+      "cordis": "4.0.0-rc.13",
+      "@auto-mas/plugin-sdk": "0.1.0"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AUTO-MAS-Project/AUTO-MAS-Cordis-Devices.git",
+    "directory": "plugins/emulator-ldplayer"
+  },
+  "peerDependencies": {
+    "@auto-mas/plugin-sdk": "0.1.0"
+  }
+}
