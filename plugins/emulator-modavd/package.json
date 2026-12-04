@@ -1,0 +1,50 @@
+{
+  "name": "@auto-mas/auto-mas-plugin-emulator-modavd",
+  "version": "0.1.2",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "mas-development": "./src/index.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "keywords": [
+    "auto-mas-plugin"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "AUTO-MAS emulator-modavd Cordis component",
+  "mas": {
+    "hidden": false,
+    "category": "game-management",
+    "description": {
+      "zh": "通过 ModAVD 管理程序接入和控制模拟器实例",
+      "en": "Connect to and control emulator instances through ModAVD"
+    }
+  },
+  "autoMas": {
+    "id": "emulator-modavd",
+    "abi": 1,
+    "hostDependencies": {
+      "cordis": "4.0.0-rc.13",
+      "@auto-mas/plugin-sdk": "0.1.0"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AUTO-MAS-Project/AUTO-MAS-Cordis-Devices.git",
+    "directory": "plugins/emulator-modavd"
+  },
+  "peerDependencies": {
+    "@auto-mas/plugin-sdk": "0.1.0"
+  }
+}
